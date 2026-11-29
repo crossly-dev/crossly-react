@@ -78,7 +78,7 @@ jobs:
           node-version: 22
           registry-url: https://registry.npmjs.org
       - name: npm publish (provenance)
-        run: npm publish "artifacts/${{ needs.build.outputs.tarball }}" --provenance --access public
+        run: npm publish "./artifacts/${{ needs.build.outputs.tarball }}" --provenance --access public
         env:
           # Empty when npm trusted publishing (OIDC) is configured instead of a token.
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
