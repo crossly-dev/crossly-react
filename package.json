@@ -46,7 +46,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@crossly/embed": "^0.1.0"
+    "@crossly/embed": "^0.2.1"
   },
   "peerDependencies": {
     "react": "^18.2.0 || ^19.0.0"
