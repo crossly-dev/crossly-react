@@ -1,27 +1,26 @@
-# @crossly/react
+<p align="center">
+  <a href="https://crossly.net"><img src="https://crossly.net/logo.png" alt="Crossly" height="64"></a>
+</p>
+<h1 align="center">@crossly/react</h1>
+<p align="center">React components for the Crossly embeddable storefront: catalog, buy button and Vault Markets widgets for your reselling inventory.</p>
+<p align="center">
+  <a href="https://crossly.net"><img src="https://raw.githubusercontent.com/crossly-dev/.github/main/badges/official-sdk.svg" alt="Official Crossly SDK" height="28"></a><br>
+  <a href="https://www.npmjs.com/package/@crossly/react"><img src="https://img.shields.io/npm/v/@crossly/react" alt="npm"></a>
+  <a href="https://www.npmjs.com/package/@crossly/react"><img src="https://img.shields.io/npm/dm/@crossly/react" alt="npm downloads"></a>
+  <a href="https://github.com/crossly-dev/crossly-react/actions/workflows/ci.yml"><img src="https://github.com/crossly-dev/crossly-react/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/crossly-dev/crossly-react#compatibility"><img src="https://img.shields.io/badge/react-18%20%7C%2019-61dafb" alt="React 18 | 19"></a>
+  <a href="https://github.com/crossly-dev/crossly-react/blob/main/LICENSE"><img src="https://img.shields.io/github/license/crossly-dev/crossly-react" alt="License"></a>
+</p>
+<p align="center">
+  <a href="https://crossly.net/docs">Docs</a> ·
+  <a href="https://crossly.net/docs/ref-embeds">Guide</a> ·
+  <a href="https://crossly.net/register">Free account</a> ·
+  <a href="https://github.com/crossly-dev">All Crossly repos</a>
+</p>
 
-[![npm](https://img.shields.io/npm/v/@crossly/react?color=10b981&label=npm)](https://www.npmjs.com/package/@crossly/react)
-[![CI](https://github.com/crossly-dev/crossly-react/actions/workflows/ci.yml/badge.svg)](https://github.com/crossly-dev/crossly-react/actions/workflows/ci.yml)
-[![React 18 | 19](https://img.shields.io/badge/react-18%20%7C%2019-61dafb)](#compatibility)
-[![types](https://img.shields.io/npm/types/@crossly/react)](./src/components.ts)
-[![license](https://img.shields.io/github/license/crossly-dev/crossly-react)](./LICENSE)
+## Quick start
 
-React components for the [Crossly](https://crossly.net) embeddable storefront. Put your Crossly listings, a buy
-button and Vault Markets price widgets on your own React site, with typed props and typed event callbacks.
-
-They wrap the custom elements from [`@crossly/embed`](https://github.com/crossly-dev/crossly-embed)
-(`<crossly-catalog>`, `<crossly-buy-button>`, `<crossly-index>`, `<crossly-mark>`). Every prop, event and
-default below comes from that package's source.
-
-- **SSR-safe.** Nothing touches `window` at import. The elements are registered in the browser on first mount.
-- **One request per mount.** Attributes are on the element before it connects, so it doesn't fetch twice.
-- **No payments on your page.** The buy button sends the buyer to a Crossly-hosted checkout.
-- **Public key only.** Uses a publishable key (`crossly_pk_live_…`). It is built to sit in page source.
-
-> Using Next.js? [`@crossly/next`](https://github.com/crossly-dev/crossly-next) re-exports these components for
-> the App Router and adds server-side fetch helpers.
-
-## Install
+### Install
 
 ```bash
 npm install @crossly/react
@@ -31,7 +30,7 @@ npm install @crossly/react
 `react` (18.2+ or 19) is a peer dependency. `@crossly/embed` is installed with this package (see
 [Why `@crossly/embed` is a dependency](#why-crosslyembed-is-a-dependency)).
 
-## Quick start
+### Use it
 
 Mint a publishable key in **Crossly → Settings → Embeds**.
 
@@ -54,7 +53,24 @@ export function Shop() {
 }
 ```
 
-A full Vite app is in [`examples/vite`](./examples/vite).
+A full Vite app is in [`examples/vite`](https://github.com/crossly-dev/crossly-react/tree/main/examples/vite).
+
+## Overview
+
+React components for the [Crossly](https://crossly.net) embeddable storefront. Put your Crossly listings, a buy
+button and Vault Markets price widgets on your own React site, with typed props and typed event callbacks.
+
+They wrap the custom elements from [`@crossly/embed`](https://github.com/crossly-dev/crossly-embed)
+(`<crossly-catalog>`, `<crossly-buy-button>`, `<crossly-index>`, `<crossly-mark>`). Every prop, event and
+default below comes from that package's source.
+
+- **SSR-safe.** Nothing touches `window` at import. The elements are registered in the browser on first mount.
+- **One request per mount.** Attributes are on the element before it connects, so it doesn't fetch twice.
+- **No payments on your page.** The buy button sends the buyer to a Crossly-hosted checkout.
+- **Public key only.** Uses a publishable key (`crossly_pk_live_…`). It is built to sit in page source.
+
+> Using Next.js? [`@crossly/next`](https://github.com/crossly-dev/crossly-next) re-exports these components for
+> the App Router and adds server-side fetch helpers.
 
 ## Components
 
@@ -235,4 +251,14 @@ it with itself. You install one package, not two. If your page also loads the ho
 
 ## License
 
-[MIT](./LICENSE)
+[MIT](https://github.com/crossly-dev/crossly-react/blob/main/LICENSE)
+
+---
+
+<p align="center">
+  <a href="https://crossly.net"><img src="https://raw.githubusercontent.com/crossly-dev/.github/main/badges/crossly.svg" alt="Crossly"></a>
+</p>
+<p align="center">
+  <b>Crossly</b>: list once, sell everywhere.<br>
+  <a href="https://crossly.net">Website</a> · <a href="https://crossly.net/docs">API docs</a> · <a href="https://github.com/crossly-dev/crossly-sdk">SDK</a> · <a href="https://github.com/crossly-dev/crossly-cli">CLI</a> · <a href="https://github.com/crossly-dev/crossly-mcp">MCP</a> · <a href="https://github.com/crossly-dev">All repos</a>
+</p>
